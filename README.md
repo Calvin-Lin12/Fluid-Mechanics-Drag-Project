@@ -1,7 +1,18 @@
-## Fluid-Mechanics-Drag-Project
+# Fluid-Mechanics-Drag-Project
 This contains all the CAD and STL files used in the drag project.
 
-# Images of 3D prints used in the experiment:
+## Parts list:
+  * 2X Weight holder
+  * 1X Cart body
+  * 1X Rail
+  * 4X Wheel
+  * 2X Wheel axle
+  * 1X Wind cone
+  * 1X Wind cylinder
+  * 4x 0.1 g weight
+  * 4x 0.2 g weight
+
+## Images of 3D prints used in the experiment:
 
 <table>
   <tr>
