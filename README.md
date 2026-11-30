@@ -9,8 +9,8 @@ This contains all the CAD and STL files used in the drag project.
   * 2X Wheel axle
   * 1X Wind cone
   * 1X Wind cylinder
-  * 4x 0.1 g weight
-  * 4x 0.2 g weight
+  * 4X 0.1 g weight
+  * 4X 0.2 g weight
 
 ## Images of 3D prints used in the experiment:
 
