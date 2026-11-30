@@ -4,7 +4,7 @@ This contains all the CAD and STL files used in the drag project.
 # Images of 3D prints used in the experiment:
 <table>
   <tr>
-    <td><img width="450" alt="Action sequences for Air Dribble" src="Weightholder.JPG" /><br>Figure 4. Action sequences for Air Dribble.</td>
+    <td><img width="450" alt="Action sequences for Air Dribble" src="[Weightholder.JPG](https://github.com/Calvin-Lin12/Fluid-Mechanics-Drag-Project/blob/main/images/Weightholder.JPG)" /><br>Figure 4. Action sequences for Air Dribble.</td>
     <td><img width="450" alt="Action sequences for Ceiling Shot" src="https://github.com/user-attachments/assets/9f7fe59e-7f31-4878-9d18-4e82d3615528" /><br>Figure 5. Action sequences for Ceiling Shot.</td>
   </tr>
   <tr>
